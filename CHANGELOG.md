@@ -2,9 +2,9 @@
 
 Notable changes to MSR Core are recorded here. The project uses [Semantic Versioning](https://semver.org/). Dates below follow Git tags where available. Early `0.1.x` entries are reconstructed from version changes and commits because tags begin at `v0.1.7`.
 
-## [1.0.0]
+## [1.0.0] - 2026-12-08
 
-> Release notes for v1.0.0. The package metadata is currently `1.0.0-beta.2`; no stable release date is recorded here because the final tag has not been published.
+> Release notes for v1.0.0. The package metadata is currently `1.0.0`.
 
 ### Added
 - Added the common `--backup-mode` CLI option with validated values (`full`, `create_only`, `restore_only`, and `manual`) ([#153](https://github.com/migration-script-runner/msr-core/issues/153), [#173](https://github.com/migration-script-runner/msr-core/issues/173)).
